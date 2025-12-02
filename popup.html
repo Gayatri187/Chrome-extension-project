@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Activity Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Daily Activity Dashboard</h1>
+  <div id="analytics">
+    <canvas id="chart" width="300" height="150"></canvas>
+    <div id="summary"></div>
+    <div id="most-visited">
+      <h2>Most Visited Sites</h2>
+      <canvas id="visitedChart" width="300" height="150"></canvas>
+      <div id="timeline">
+        <h2>Activity Timeline</h2>
+        <canvas id="timelineChart" width="300" height="150"></canvas>
+        <div id="reports">
+          <h2>Daily/Weekly Reports</h2>
+          <div id="report-summary"></div>
+        </div>
+      </div>
+    </div>
+    <table id="activity-table">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Type</th>
+          <th>Title</th>
+          <th>URL</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <script src="popup.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>
